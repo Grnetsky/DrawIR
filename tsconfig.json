@@ -40,6 +40,9 @@
       "path": "packages/parser/mermaid"
     },
     {
+      "path": "packages/parser/pdf"
+    },
+    {
       "path": "packages/render/core"
     },
     {

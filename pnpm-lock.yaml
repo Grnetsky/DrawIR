@@ -26,6 +26,9 @@ importers:
       '@drawir/parser-mermaid':
         specifier: workspace:*
         version: link:packages/parser/mermaid
+      '@drawir/parser-pdf':
+        specifier: workspace:*
+        version: link:packages/parser/pdf
       '@drawir/parser-sketch':
         specifier: workspace:*
         version: link:packages/parser/sketch
@@ -107,6 +110,15 @@ importers:
       '@drawir/core':
         specifier: workspace:*
         version: link:../../core
+
+  packages/parser/pdf:
+    dependencies:
+      '@drawir/core':
+        specifier: workspace:*
+        version: link:../../core
+      fflate:
+        specifier: ^0.8.3
+        version: 0.8.3
 
   packages/parser/sketch:
     dependencies:
@@ -335,6 +347,7 @@ packages:
 
   concat-stream@2.0.0:
     resolution: {integrity: sha512-MWufYdFw53ccGjCA+Ol7XJYpAlW6/prSMzuPOTRnJGcGzuhLn4Scrz7qf6o8bROZ514ltazcIFJZevcfbo0x7A==}
+    engines: {'0': node >= 6.0}
 
   debug@4.4.3:
     resolution: {integrity: sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==}

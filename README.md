@@ -1,6 +1,6 @@
 # DrawIR
 
-DrawIR 是平台无关的矢量绘图中间描述语言（IR）monorepo。CAD、Visio、draw.io、Figma、Sketch、SVG、EPGIS SYM、GenCAD、Mermaid 解析器只生成矢量数据，Canvas 等后端各自实现渲染接口；核心库不包含编辑器、Pen、原生图形或 DOM 对象。
+DrawIR 是平台无关的矢量绘图中间描述语言（IR）monorepo。CAD、Visio、draw.io、Figma、Sketch、SVG、EPGIS SYM、GenCAD、Mermaid、PDF 解析器只生成矢量数据，Canvas 等后端各自实现渲染接口；核心库不包含编辑器、Pen、原生图形或 DOM 对象。
 
 ## 文档
 
@@ -22,6 +22,7 @@ DrawIR 是平台无关的矢量绘图中间描述语言（IR）monorepo。CAD、
 - `@drawir/parser-sym`（`packages/parser/sym`）：EPGIS `EP Version 1.0` 符号库 `.sym` → Vector IR。
 - `@drawir/parser-gencad`（`packages/parser/gencad`）：GenCAD 1.4 PCB `.cad` → Vector IR。
 - `@drawir/parser-mermaid`（`packages/parser/mermaid`）：Mermaid（flowchart / sequenceDiagram，内置布局）→ Vector IR。
+- `@drawir/parser-pdf`（`packages/parser/pdf`）：PDF 矢量页面（路径、文字、图片、渐变、图层、加密）→ Vector IR，源码与 `../meta2d-pdf/src` 同步。
 
 根包 `drawir` 统一导出以上 API，也可以只使用子包。
 
@@ -65,7 +66,7 @@ pnpm build
 pnpm dev
 ```
 
-打开终端显示的本地地址。Demo 默认加载内置 Vector IR 示例，支持打开或拖放 DXF / VSDX / draw.io / Figma / Sketch / SVG / SYM / GenCAD / Mermaid（.mmd）文件、Canvas / SVG / HTML / meta2d 后端切换，以及缩放、平移和适应画布。
+打开终端显示的本地地址。Demo 默认加载内置 Vector IR 示例，支持打开或拖放 DXF / VSDX / draw.io / Figma / Sketch / SVG / SYM / GenCAD / Mermaid（.mmd）/ PDF 文件、Canvas / SVG / HTML / meta2d 后端切换，以及缩放、平移和适应画布。
 
 ```bash
 pnpm demo:build

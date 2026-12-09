@@ -13,6 +13,7 @@ import {
   parseSym,
   parseGenCAD,
   parseMermaid,
+  parsePdf,
   parseVisio,
   pathItem,
   Meta2dRenderer,
@@ -196,6 +197,9 @@ async function openFile(file: File) {
     } else if (extension === 'mmd' || extension === 'mermaid') {
       currentDocument = await parseMermaid(bytes);
       updateInfo('Mermaid', file.name);
+    } else if (extension === 'pdf') {
+      currentDocument = await parsePdf(bytes, { pageBorder: true });
+      updateInfo('PDF', file.name);
     } else if (extension === 'sketch') {
       currentDocument = await parseSketch(bytes);
       updateInfo('Sketch', file.name);
@@ -206,7 +210,7 @@ async function openFile(file: File) {
       currentDocument = await parseDrawio(bytes, { pageBorder: true });
       updateInfo('draw.io', file.name);
     } else {
-      throw new Error('请选择 .dxf、.vsdx、.drawio、.fig、.sketch、.svg、.sym、.cad 或 .mmd 文件');
+      throw new Error('请选择 .dxf、.vsdx、.drawio、.fig、.sketch、.svg、.sym、.cad、.mmd 或 .pdf 文件');
     }
     const errors = currentDocument.stats?.errors?.length || 0;
     status.textContent = errors ? `已打开，${errors} 条内容未能解析` : '解析完成';

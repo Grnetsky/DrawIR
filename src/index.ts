@@ -8,6 +8,7 @@ export * from '@drawir/parser-svg';
 export * from '@drawir/parser-sym';
 export * from '@drawir/parser-gencad';
 export * from '@drawir/parser-mermaid';
+export * from '@drawir/parser-pdf';
 export * from '@drawir/render-core';
 export * from '@drawir/render-canvas';
 export * from '@drawir/render-svg';

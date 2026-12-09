@@ -16,6 +16,7 @@ export default defineConfig({
       '@drawir/parser-sym': packageSource('parser/sym/src/index.ts'),
       '@drawir/parser-gencad': packageSource('parser/gencad/src/index.ts'),
       '@drawir/parser-mermaid': packageSource('parser/mermaid/src/index.ts'),
+      '@drawir/parser-pdf': packageSource('parser/pdf/src/index.ts'),
       '@drawir/render-core': packageSource('render/core/src/index.ts'),
       '@drawir/render-canvas': packageSource('render/canvas/src/index.ts'),
       '@drawir/render-svg': packageSource('render/svg/src/index.ts'),

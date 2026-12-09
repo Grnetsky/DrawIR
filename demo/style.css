@@ -35,7 +35,7 @@ button { cursor: pointer; }
 .eyebrow { margin: 0 0 10px; color: #75839a; font-size: 10px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; }
 h1 { margin: 0; font-size: 22px; line-height: 1.45; letter-spacing: -.4px; }
 .intro { margin: 12px 0 22px; color: #6d7b90; font-size: 12px; line-height: 1.8; }
-.button { width: 100%; height: 39px; margin-top: 9px; border-radius: 6px; font-size: 12px; font-weight: 600; transition: .15s; }
+.button { width: 100%; min-height: 39px; padding: 6px 10px; line-height: 1.5; margin-top: 9px; border-radius: 6px; font-size: 12px; font-weight: 600; transition: .15s; }
 .button.primary { color: #fff; background: #2372d8; border: 1px solid #2372d8; }
 .button.primary:hover { background: #195fac; }
 .button.secondary { color: #35445a; background: #fff; border: 1px solid #d8dfe8; }
